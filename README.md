@@ -23,8 +23,7 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Python   13 mins               🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜   80.63 %
-CSV      3 mins                🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   19.37 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
